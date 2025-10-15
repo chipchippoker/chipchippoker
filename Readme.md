@@ -87,7 +87,7 @@
 
 ## 게임 기본 설명
 
-<img src="https://github.com/SuyeonSun/test/assets/77823761/e071de34-8f75-4460-82fa-6c191ba6877a" width="500" height="300">
+<img src="https://github.com/user-attachments/assets/52f9e6cf-3cd4-4cae-90b2-064c1c35cdd5" width="500" height="300">
 <img src="https://github.com/SuyeonSun/test/assets/77823761/c1cc3cbc-b48b-47d2-8268-9edff1e099a6" width="500" height="300">
 <img src="https://github.com/SuyeonSun/test/assets/77823761/ac09adf1-3753-411e-8994-c66f99794a61" width="500" height="300">
 <img src="https://github.com/SuyeonSun/test/assets/77823761/5e0e6359-b10e-43a3-92f5-fc74ace35428" width="500" height="300">
